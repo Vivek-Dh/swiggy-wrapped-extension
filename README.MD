@@ -1,27 +1,45 @@
-🚀 Installation & Usage
+# 🍔 Swiggy Wrapped Extension
 
-📥 Install the Extension
+> Your personal Swiggy year in review - See your food journey, favorite restaurants, and ordering habits with beautiful visualizations!
 
-1. Clone this repo into a folder locally (e.g., swiggy-wrapped-extension).
+## 🚀 Quick Start
 
-2. Type chrome://extensions in your address bar and hit Enter.
+### 📥 Installation
 
-3. Toggle "Developer mode" in the top right corner.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/yourusername/swiggy-wrapped-extension.git
+   cd swiggy-wrapped-extension
+   ```
 
-4. Click on "Load unpacked" and select the folder where you cloned the repo.
+2. **Load the extension in Chrome**
+   - Open `chrome://extensions` in your browser
+   - Enable "**Developer mode**" (top-right toggle)
+   - Click "**Load unpacked**" and select the extension folder
 
-5. The extension should now be installed, and you should see it in the list of extensions.
+### 🔑 Get Your API Key
 
-🔑 Get Your API Key
+1. Visit [Google AI Studio](https://aistudio.google.com/app/api-keys)
+2. Create a new API key (it's free!)
+3. Copy the generated key
 
-6. Go to Google AI Studio - https://aistudio.google.com/app/api-keys to get a free API key.
+### 🍔 Generate Your Wrapped
 
-🍔 Generate Your Wrapped
+1. Log in to [Swiggy](https://www.swiggy.com/) in your browser
+2. Click the extension icon in your toolbar
+3. Click "**Open Wrapped App**"
+4. Paste your Gemini API Key
+5. Select your desired time range
+6. Click "**Generate**" and wait (1-2 minutes)
 
-7. Open swiggy.com in a new tab and make sure you are logged in.
+## ⏳ Processing Time
 
-8. Click the extension icon in your toolbar and hit "Open Wrapped App".
+- **Estimated time**: 1.5 - 2 minutes
+- Time varies based on your order history
+- Please keep the tab open during processing
 
-9. Paste your Gemini API Key, select a time range, and click on "Generate".
+## 📱 Preview
 
-10. Wait for the extension to fetch your orders and process them. Based on the number of orders, it may take between 1.5 - 2 minutes.
+<div align="center">
+  <img src="./swiggy-wrapped.png" alt="Swiggy Wrapped in Action" width="80%"/>
+</div>
