@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Swiggy Wrapped 2025</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- SETUP -->
+    <div id="setup-screen" class="screen active">
+        <div class="setup-box">
+            <h1 class="title">WRAPPED</h1>
+            <p class="subtitle">SWIGGY EDITION</p>
+            <input type="password" id="apiKey" placeholder="Gemini API Key (AIza...)" />
+            <select id="timeRange">
+                <option value="1">Last 30 Days</option>
+                <option value="3">Last 3 Months</option>
+                <option value="6">Last 6 Months</option>
+                <option value="12" selected>Last 1 Year</option>
+            </select>
+            <button id="startBtn" class="btn-go">GENERATE</button>
+        </div>
+    </div>
+
+    <!-- LOADING -->
+    <div id="loading-screen" class="screen hidden">
+        <div class="vinyl"></div>
+        <h2 id="statusText" style="font-family:'Permanent Marker'; color:white; font-size:30px;">LOADING...</h2>
+        <div class="progress-bar"><div id="progressBar" class="fill"></div></div>
+    </div>
+
+    <!-- RESULT -->
+    <div id="result-screen" class="screen hidden">
+        <div class="bento-grid" id="cardsContainer"></div>
+        <button id="restartBtn" class="fab-restart">↺</button>
+    </div>
+
+    <!-- MODAL -->
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-content">
+            <button id="closeModal" class="close-btn">&times;</button>
+            <div id="modalTitle" class="modal-header"></div>
+            <div id="modalBody" class="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="wrapped.js"></script>
+</body>
+</html>
